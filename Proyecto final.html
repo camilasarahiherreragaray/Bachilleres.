@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Ansiedad en los Adolescentes</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#D18C86,#DB9C97);
+color:#000000;
+line-height:1.6;
+}
+
+header{
+background:#A64DC9;
+color:white;
+padding:20px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:1200px;
+margin:auto;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+color:white;
+background:
+linear-gradient(rgba(0,0,0,.5),
+rgba(0,0,0,.5)),
+url("ansiedad.png");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-top:10px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#A388BF;
+color:black;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+}
+
+section{
+max-width:1200px;
+margin:auto;
+padding:50px 20px;
+}
+
+h2{
+text-align:center;
+margin-bottom:25px;
+color:#000000;
+}
+
+.tarjetas{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.tarjeta{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.tarjeta:hover{
+transform:translateY(-8px);
+}
+
+.estadisticas{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.estadistica{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+text-align:center;
+}
+
+.estadistica h3{
+font-size:2rem;
+color:#000000;
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.galeria img{
+width:100%;
+border-radius:15px;
+}
+
+form{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+input, textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+background:#2563eb;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:8px;
+cursor:pointer;
+}
+
+footer{
+background:#000000;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+.dark{
+background:#111827;
+color:white;
+}
+
+.dark .tarjeta,
+.dark form,
+.dark .estadistica{
+background:#000000;
+color:white;
+}
+
+.modo{
+position:fixed;
+right:20px;
+bottom:20px;
+background:black;
+color:white;
+padding:12px;
+border-radius:50%;
+cursor:pointer;
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h2>La Ansiedad Adolescentes</h2>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#causas">Causas</a></li>
+<li><a href="#soluciones">Soluciones</a></li>
+<li><a href="#estadisticas">Datos</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero" id="inicio">
+<h1>La Ansiedad en los Adolescentes</h1>
+<p>Comprender y prevenir y apoyar es lo mejor para tener una mejor  salud mental, en los adolesentes hoy en dia.</p>
+
+<a href="#causas" class="btn">Conocer Más</a>
+</section>
+
+<section>
+<h2>¿Qué es la ansiedad?</h2>
+
+<p>
+La ansiedad es una respuesta natural del cuerpo ante situaciones de estrés o preocupación.
+Sin embargo, cuando se vuelve constante e intensa puede afectar el bienestar emocional,
+las relaciones personales y el rendimiento escolar de los adolescentes.
+</p>
+</section>
+
+<section id="causas">
+
+<h2>Principales Causas</h2>
+
+<div class="tarjetas">
+
+<div class="tarjeta">
+<h3>🧬 Genética</h3>
+<p>Los antecedentes familiares pueden aumentar el riesgo.</p>
+</div>
+
+<div class="tarjeta">
+<h3>⚠ Experiencias Traumáticas</h3>
+<p>Eventos difíciles pueden generar ansiedad persistente.</p>
+</div>
+
+<div class="tarjeta">
+<h3>📚 Estrés Escolar</h3>
+<p>Exámenes, tareas y presión académica.</p>
+</div>
+
+<div class="tarjeta">
+<h3>📱 Redes Sociales</h3>
+<p>Comparaciones constantes y presión social.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Síntomas Comunes</h2>
+
+<div class="tarjetas">
+
+<div class="tarjeta">😟 Nerviosismo constante</div>
+<div class="tarjeta">💓 Palpitaciones</div>
+<div class="tarjeta">😴 Problemas para dormir</div>
+<div class="tarjeta">🤯 Dificultad para concentrarse</div>
+<div class="tarjeta">😢 Irritabilidad</div>
+
+</div>
+
+</section>
+
+<section id="soluciones">
+
+<h2>Posibles Soluciones</h2>
+
+<div class="tarjetas">
+
+<div class="tarjeta">
+<h3>🧠 Terapia Cognitivo Conductual</h3>
+<p>Ayuda a cambiar pensamientos negativos.</p>
+</div>
+
+<div class="tarjeta">
+<h3>🫁 Respiración Profunda</h3>
+<p>Reduce el estrés y la tensión.</p>
+</div>
+
+<div class="tarjeta">
+<h3>😴 Dormir Bien</h3>
+<p>Favorece el equilibrio emocional.</p>
+</div>
+
+<div class="tarjeta">
+<h3>🏃 Ejercicio</h3>
+<p>Libera endorfinas y mejora el ánimo.</p>
+</div>
+
+<div class="tarjeta">
+<h3>🧘 Mindfulness</h3>
+<p>Ayuda a vivir el presente.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="estadisticas">
+
+<h2>Estadísticas</h2>
+
+<div class="estadisticas">
+
+<div class="estadistica">
+<h3>31%</h3>
+<p>Presenta síntomas de ansiedad.</p>
+</div>
+
+<div class="estadistica">
+<h3>70%</h3>
+<p>No busca ayuda profesional.</p>
+</div>
+
+<div class="estadistica">
+<h3>50%</h3>
+<p>Mejora con apoyo oportuno.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2> Video Informativo:Sobre la Ansiedad en los Adolesentes y sus posibles causas </h2>
+
+<iframe width="100%" height="500">
+<source src="video ansiedad.mp4">
+</video>
+</iframe>
+
+</section>
+
+<section>
+
+<h2>Galería</h2>
+
+<div class="galeria">
+
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80">
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<form>
+
+<input type="text" placeholder="Nombre">
+
+<input type="email" placeholder="Correo Electrónico">
+
+<textarea rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+<button type="submit">Enviar</button>
+
+</form>
+
+</section>
+
+<section>
+
+<h2>Recursos de Ayuda</h2>
+
+<ul>
+<li><a href="https://www.who.int/es/health-topics/mental-health" target="_blank">OMS - Salud Mental</a></li>
+
+<li><a href="https://www.unicef.org/es/salud-mental" target="_blank">UNICEF - Salud Mental</a></li>
+
+<li><a href="https://www.gob.mx/salud/lineadelavida" target="_blank">Línea de la Vida México</a></li>
+</ul>
+
+</section>
+
+<footer>
+
+<p>Proyecto Final 2026 | La Ansiedad en los Adolescentes</p>
+
+</footer>
+
+<div class="modo" onclick="document.body.classList.toggle('dark')">
+🌙
+</div>
+
+</body>
+</html>
+
